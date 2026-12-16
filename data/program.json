@@ -1,0 +1,132 @@
+{
+  "_documentation": {
+    "description": "Multi-day conference schedule rendered on program.html. Edit this file when the final program is ready."
+  },
+  "statusMessage": "Provisional example schedule — session times, rooms, and talks will be populated once the review process concludes.",
+  "days": [
+    {
+      "id": "day-1",
+      "label": "Day 1",
+      "date": "Mon, Oct 18, 2027 [PROVISIONAL]",
+      "sessions": [
+        {
+          "time": "08:30 – 09:15",
+          "type": "break",
+          "title": "Registration & Morning Coffee",
+          "room": "Hamilton Building Foyer"
+        },
+        {
+          "time": "09:15 – 09:45",
+          "type": "opening",
+          "title": "Opening Remarks & Welcome to Trinity College Dublin",
+          "room": "Edmund Burke Theatre",
+          "chair": "General Chairs & IFIP TC14 Representative"
+        },
+        {
+          "time": "09:45 – 10:45",
+          "type": "keynote",
+          "badge": "Keynote I",
+          "title": "Opening Keynote: [Speaker & Title TBA]",
+          "room": "Edmund Burke Theatre",
+          "chair": "Chair: [Programme Chair TBA]"
+        },
+        {
+          "time": "10:45 – 11:15",
+          "type": "break",
+          "title": "Coffee Break",
+          "room": "Arts Building Concourse"
+        },
+        {
+          "time": "11:15 – 12:45",
+          "type": "paper-session",
+          "badge": "Session 1A",
+          "title": "Game Design, AI & Player Experience [PROVISIONAL]",
+          "room": "Joly Theatre, Hamilton Building",
+          "chair": "Chair: Dr. [TBA]",
+          "items": [
+            { "title": "[Sample Paper 1] Adaptive Procedural Narrative in Cooperative Play", "authors": "A. Researcher, B. Collaborator · Full Paper" },
+            { "title": "[Sample Paper 2] Evaluating Affective Engagement in Multimodal Games", "authors": "C. Author, D. Co-Author · Full Paper" },
+            { "title": "[Sample Paper 3] Accessible Controller Mappings for Action Games", "authors": "F. Investigator · Short Paper" }
+          ]
+        },
+        {
+          "time": "12:45 – 14:00",
+          "type": "break",
+          "title": "Lunch",
+          "room": "TCD Dining Hall"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "type": "paper-session",
+          "badge": "Session 1B",
+          "title": "Extended Reality (XR) & Tangible Play [PROVISIONAL]",
+          "room": "Synge Theatre, Hamilton Building",
+          "chair": "Chair: Prof. [TBA]",
+          "items": [
+            { "title": "[Sample Paper 4] Spatial Audio Cues in Shared Mixed Reality Spaces", "authors": "G. Scholar, H. Engineer · Full Paper" },
+            { "title": "[Sample Paper 5] Tangible Storytelling Kits for Heritage Exhibitions", "authors": "I. Designer, J. Curator · Short Paper" }
+          ]
+        },
+        {
+          "time": "16:00 – 18:00",
+          "type": "demo",
+          "badge": "Demos & Reception",
+          "title": "Interactive Demo Showcase & Welcome Reception [PROVISIONAL]",
+          "room": "Trinity Long Room Hub"
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Day 2",
+      "date": "Tue, Oct 19, 2027 [PROVISIONAL]",
+      "sessions": [
+        {
+          "time": "09:30 – 10:30",
+          "type": "keynote",
+          "badge": "Keynote II",
+          "title": "Keynote Address II: [Speaker & Title TBA]",
+          "room": "Edmund Burke Theatre"
+        },
+        {
+          "time": "11:00 – 16:30",
+          "type": "paper-session",
+          "title": "Full Papers, Short Papers & Work-in-Progress Tracks [PROVISIONAL]",
+          "room": "Hamilton Building Lecture Theatres"
+        },
+        {
+          "time": "19:00 – 22:00",
+          "type": "social",
+          "badge": "Social Event",
+          "title": "Conference Banquet & Best Paper Awards [PROVISIONAL]",
+          "room": "Historic Dining Hall, TCD"
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Day 3",
+      "date": "Wed, Oct 20, 2027 [PROVISIONAL]",
+      "sessions": [
+        {
+          "time": "09:30 – 12:30",
+          "type": "paper-session",
+          "title": "Workshops, Tutorials & Doctoral Consortium [PROVISIONAL]",
+          "room": "O'Reilly Institute (SCSS)"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "type": "paper-session",
+          "title": "IFIP TC14 Community Panel & Town Hall [PROVISIONAL]",
+          "room": "Joly Theatre"
+        },
+        {
+          "time": "15:30 – 16:15",
+          "type": "opening",
+          "title": "Closing Ceremony & ICEC 2028 Handover [PROVISIONAL]",
+          "room": "Joly Theatre"
+        }
+      ]
+    }
+  ]
+}

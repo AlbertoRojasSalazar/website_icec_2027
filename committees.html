@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organisation — IFIP ICEC 2027</title>
+  <meta name="description" content="Conference Chairs, Scientific Committees Chairs, and Conference Organisation for IFIP ICEC 2027 at Trinity College Dublin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="module" src="js/components.js"></script>
+  <script type="module" src="js/render-data.js"></script>
+</head>
+<body>
+  <site-header></site-header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-label">IFIP ICEC 2027</span>
+        <h1 class="page-header__title">Organisation</h1>
+        <p class="page-header__desc">
+          Conference chairs, scientific committee chairs, and local organisation team for IFIP ICEC 2027 at Trinity College Dublin.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="committees-container" aria-live="polite">
+          <div class="data-loading">Loading organisation...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+{
+  "_documentation": {
+    "description": "Conference Organisation roster rendered dynamically on committees.html. Each section contains 'groups' with a role title and a 'members' array. Leave 'members' as [] to display 'To be announced'."
+  },
+  "sections": [
+    {
+      "id": "general-chairs",
+      "title": "Conference Chairs",
+      "groups": [
+        {
+          "role": "General Chair",
+          "members": [
+            {
+              "name": "Mads Haahr",
+              "affiliation": "Trinity College Dublin, Ireland"
+            }
+          ]
+        },
+        {
+          "role": "Steering General Chair",
+          "members": [
+            {
+              "name": "Esteban Clua",
+              "affiliation": "UFF, Brazil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scientific-committees-chairs",
+      "title": "Scientific Committees Chairs",
+      "groups": [
+        {
+          "role": "Programme Chairs",
+          "members": [
+            {
+              "name": "Alberto Rojas-Salazar",
+              "affiliation": "Universidad de Costa Rica, Costa Rica"
+            }
+          ]
+        },
+        {
+          "role": "Journal Track Chairs",
+          "members": [
+            {
+              "name": "Barbara Göbl",
+              "affiliation": "University of Vienna, Austria"
+            },
+            {
+              "name": "Gareth W. Young",
+              "affiliation": "Trinity College Dublin, Ireland"
+            },
+            {
+              "name": "Kazutaka Kurihara",
+              "affiliation": "Tsuda University, Japan"
+            }
+          ]
+        },
+        {
+          "role": "Workshops Chair",
+          "members": []
+        },
+        {
+          "role": "Student Competition Chairs",
+          "members": []
+        },
+        {
+          "role": "Work-in-Progress Chairs",
+          "members": []
+        },
+        {
+          "role": "Interactive Entertainment Showcase Chairs",
+          "members": [
+            {
+              "name": "Svetlana Rudenko",
+              "affiliation": "Haunted Planet Studios, Ireland"
+            }
+          ]
+        },
+        {
+          "role": "Doctoral Consortium Chairs",
+          "members": []
+        },
+        {
+          "role": "Publication Chairs",
+          "members": [
+            {
+              "name": "Alberto Rojas-Salazar",
+              "affiliation": "Universidad de Costa Rica, Costa Rica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conference-organization",
+      "title": "Conference Organisation",
+      "groups": [
+        {
+          "role": "Local Chair",
+          "members": [
+            {
+              "name": "Gareth W. Young",
+              "affiliation": "Trinity College Dublin, Ireland"
+            }
+          ]
+        },
+        {
+          "role": "Web",
+          "members": [
+            {
+              "name": "Alberto Rojas-Salazar",
+              "affiliation": "Universidad de Costa Rica, Costa Rica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

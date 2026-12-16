@@ -1,0 +1,32 @@
+{
+  "_documentation": {
+    "description": "Conference sponsors displayed at the bottom of index.html. Replace placeholder SVG files in assets/logos/sponsors/ with official sponsor logos."
+  },
+  "intro": "IFIP ICEC 2027 gratefully acknowledges our institutional and industry supporters [PROVISIONAL PLACEHOLDERS].",
+  "sponsors": [
+    {
+      "name": "Sponsor Alpha (Placeholder)",
+      "tier": "Platinum",
+      "logo": "assets/logos/sponsors/sponsor-1.svg",
+      "url": "#"
+    },
+    {
+      "name": "Sponsor Beta (Placeholder)",
+      "tier": "Gold",
+      "logo": "assets/logos/sponsors/sponsor-2.svg",
+      "url": "#"
+    },
+    {
+      "name": "Dublin Research Lab (Placeholder)",
+      "tier": "Institutional Partner",
+      "logo": "assets/logos/sponsors/sponsor-3.svg",
+      "url": "#"
+    },
+    {
+      "name": "Interactive Studio (Placeholder)",
+      "tier": "Silver",
+      "logo": "assets/logos/sponsors/sponsor-4.svg",
+      "url": "#"
+    }
+  ]
+}

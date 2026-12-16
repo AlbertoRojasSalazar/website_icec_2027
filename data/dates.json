@@ -1,0 +1,231 @@
+{
+  "_documentation": {
+    "description": "Single source of truth for all IFIP-ICEC 2027 dates and the global under-construction banner. Updated with the official Steering Committee schedule. Consumed dynamically by index.html, cfp.html, and submission.html.",
+    "howToToggleBanner": "Set underConstructionNotice.enabled to false when the site is finalised.",
+    "howToEditDates": "Use 'DD Month YYYY' format. Set 'extendedDate' to a non-null string to strike through 'originalDate' and highlight the extension. Set 'passed' to true to manually strike through, false to force active, or null for automatic expiration at 23:59 AoE."
+  },
+  "underConstructionNotice": {
+    "enabled": true,
+    "label": "Website Under Construction",
+    "message": "This website is currently under construction. Dates and conference details are updated as confirmed by the Organising and Steering Committees and remain subject to change."
+  },
+  "timezoneNote": "All deadlines are 23:59 Anywhere on Earth (AoE).",
+  "conference": {
+    "id": "conference-dates",
+    "label": "IFIP-ICEC 2027",
+    "originalDate": "26–29 October 2027",
+    "extendedDate": null,
+    "passed": null,
+    "note": "Trinity College Dublin, Dublin, Ireland"
+  },
+  "homeGroups": [
+    {
+      "title": "Regular Submissions",
+      "items": [
+        { "trackId": "journal-track", "field": "submissionDeadline", "label": "Journal Papers" },
+        { "trackId": "workshops", "field": "submissionDeadline", "label": "Workshop Proposals" },
+        { "trackId": "tutorials", "field": "submissionDeadline", "label": "Tutorial Proposals" },
+        { "trackId": "conference-track", "field": "submissionDeadline", "label": "Conference Papers" },
+        { "trackId": "interactive-showcase", "field": "submissionDeadline", "label": "Interactive Entertainment Showcase" },
+        { "trackId": "work-in-progress", "field": "submissionDeadline", "label": "Works-in-Progress" },
+        { "trackId": "student-competition", "field": "submissionDeadline", "label": "Student Competition" }
+      ]
+    },
+    {
+      "title": "Late Submissions (Not Included in the Proceedings)",
+      "items": [
+        { "trackId": "student-competition", "field": "lateSubmissionDeadline", "label": "Student Competition" },
+        { "trackId": "doctoral-consortium", "field": "submissionDeadline", "label": "Doctoral Consortium" },
+        { "trackId": "interactive-showcase", "field": "lateSubmissionDeadline", "label": "Interactive Entertainment Showcase" }
+      ]
+    },
+    {
+      "title": "Notifications, Revisions & Camera-Ready",
+      "items": [
+        { "trackId": "journal-track", "field": "firstNotificationDate", "label": "Journal Papers (First Notification)" },
+        { "trackId": "workshops", "field": "notificationDate", "label": "Workshop and Tutorial Proposals Notification" },
+        { "trackId": "journal-track", "field": "rebuttalDate", "label": "Journal Papers — Revision and Rebuttal Deadline" },
+        { "trackId": "conference-track", "field": "notificationDate", "label": "Other Regular Tracks Notification" },
+        { "trackId": "conference-track", "field": "cameraReadyDate", "label": "Conference Proceedings — Camera-Ready Deadline" },
+        { "trackId": "journal-track", "field": "finalNotificationDate", "label": "Journal Papers (Final Notification)" },
+        { "trackId": "doctoral-consortium", "field": "notificationDate", "label": "Late Submissions Notification" }
+      ]
+    }
+  ],
+  "tracks": {
+    "journal-track": {
+      "label": "Journal Track",
+      "submissionDeadline": {
+        "originalDate": "1 February 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "firstNotificationDate": {
+        "originalDate": "16 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "rebuttalDate": {
+        "originalDate": "24 May 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "finalNotificationDate": {
+        "originalDate": "9 July 2027",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "conference-track": {
+      "label": "Conference Track",
+      "submissionDeadline": {
+        "originalDate": "22 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "16 June 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "cameraReadyDate": {
+        "originalDate": "27 June 2027",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "work-in-progress": {
+      "label": "Works-in-Progress",
+      "submissionDeadline": {
+        "originalDate": "22 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "16 June 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "cameraReadyDate": {
+        "originalDate": "27 June 2027",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "workshops": {
+      "label": "Workshops",
+      "submissionDeadline": {
+        "originalDate": "6 March 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "proceedingsDeadline": {
+        "originalDate": "22 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "17 May 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "cameraReadyDate": {
+        "originalDate": "27 June 2027",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "tutorials": {
+      "label": "Tutorials",
+      "submissionDeadline": {
+        "originalDate": "6 March 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "proceedingsDeadline": {
+        "originalDate": "22 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "17 May 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "cameraReadyDate": {
+        "originalDate": "27 June 2027",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "interactive-showcase": {
+      "label": "Interactive Entertainment Showcase",
+      "submissionDeadline": {
+        "originalDate": "22 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "16 June 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "cameraReadyDate": {
+        "originalDate": "27 June 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "lateSubmissionDeadline": {
+        "originalDate": "12 July 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "lateNotificationDate": {
+        "originalDate": "To be announced",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "student-competition": {
+      "label": "Student Game and Interactive Entertainment Competition",
+      "submissionDeadline": {
+        "originalDate": "22 April 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "16 June 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "cameraReadyDate": {
+        "originalDate": "27 June 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "lateSubmissionDeadline": {
+        "originalDate": "12 July 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "lateNotificationDate": {
+        "originalDate": "To be announced",
+        "extendedDate": null,
+        "passed": null
+      }
+    },
+    "doctoral-consortium": {
+      "label": "Doctoral Consortium",
+      "submissionDeadline": {
+        "originalDate": "12 July 2027",
+        "extendedDate": null,
+        "passed": null
+      },
+      "notificationDate": {
+        "originalDate": "To be announced",
+        "extendedDate": null,
+        "passed": null
+      }
+    }
+  }
+}

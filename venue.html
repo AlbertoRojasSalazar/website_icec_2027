@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venue &amp; Travel — IFIP ICEC 2027</title>
+  <meta name="description" content="Venue details at Trinity College Dublin, travel from Dublin Airport, accommodation, and map for IFIP ICEC 2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="module" src="js/components.js"></script>
+  <script type="module" src="js/render-data.js"></script>
+</head>
+<body>
+  <site-header></site-header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-label">Dublin, Ireland</span>
+        <h1 class="page-header__title">Venue &amp; Travel</h1>
+        <p class="page-header__desc">
+          Trinity College Dublin — School of Computer Science and Statistics (SCSS).
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="note note--provisional">
+          <strong>Provisional Details:</strong> Exact lecture rooms and negotiated hotel rates will be announced closer to the conference.
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <h2>Trinity College Dublin</h2>
+            <p>
+              Founded in 1592, Trinity College Dublin sits in the centre of Dublin on College Green. IFIP ICEC 2027 is hosted by the <strong>School of Computer Science and Statistics (SCSS)</strong>, with sessions provisionally planned across the Hamilton Building, O'Reilly Institute, and Arts Building.
+            </p>
+            <p class="text-muted">
+              <strong>Address:</strong><br />
+              O'Reilly Institute, Trinity College Dublin<br />
+              College Green, Dublin 2, D02 PN40, Ireland
+            </p>
+          </div>
+
+          <div>
+            <div class="map-frame" aria-label="Map of Trinity College Dublin">
+              <iframe
+                title="Trinity College Dublin Campus Map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-6.2625%2C53.3408%2C-6.2465%2C53.3468&amp;layer=mapnik&amp;marker=53.3438%2C-6.2546"
+              ></iframe>
+            </div>
+            <p class="mt-1 mb-0 text-muted">
+              <small><a href="https://www.openstreetmap.org/?mlat=53.3438&amp;mlon=-6.2546#map=16/53.3438/-6.2546" target="_blank" rel="noopener noreferrer">Open in OpenStreetMap &nearr;</a></small>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="travel-heading">
+      <div class="container prose">
+        <span class="section-label">Getting Here</span>
+        <h2 id="travel-heading">From Dublin Airport (DUB)</h2>
+        <p>
+          Dublin Airport is about 12 km north of Trinity College (25–45 minutes depending on traffic):
+        </p>
+        <ul>
+          <li><strong>Dublin Express (Routes 782 / 784):</strong> Direct coaches via the Port Tunnel stopping at Custom House Quay and Pearse Street / Trinity College.</li>
+          <li><strong>Aircoach (Route 700):</strong> 24/7 express service to O'Connell Bridge and Suffolk Street, steps from campus.</li>
+          <li><strong>Dublin Bus (Routes 16 &amp; 41) &amp; Taxi:</strong> Public bus service to the city centre, or metered taxis outside Terminals 1 &amp; 2 (~€30–€45 [PROVISIONAL]).</li>
+          <li><strong>Rail &amp; Tram:</strong> Served directly by the Luas Green Line (Trinity stop) and DART commuter rail at Pearse Station.</li>
+        </ul>
+
+        <h2 class="mt-3">Accommodation</h2>
+        <p class="mb-0">
+          Numerous hotels and guesthouses sit within a 5–15 minute walk of campus across Dublin 2 (College Green, Pearse Street, St. Stephen's Green) and Dublin 1 (O'Connell Street / Docklands). Conference room-block recommendations will be shared when registration opens <code>[PROVISIONAL]</code>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

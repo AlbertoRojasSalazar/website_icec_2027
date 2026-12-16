@@ -1,0 +1,229 @@
+{
+  "_documentation": {
+    "description": "Official Call for Papers data for cfp.html based on the IFIP-ICEC 2027 Steering Committee CFP. Each track 'id' matches data/dates.json and data/submission.json."
+  },
+  "introduction": {
+    "lead": "IFIP Technical Committee 14 promotes research, innovation and knowledge exchange in entertainment computing, encompassing both the development of new technologies and the understanding of the experiences they enable.",
+    "paragraphs": [
+      "ICEC 2027 welcomes original contributions that advance the state of the art in entertainment computing, whether through technological innovation, theoretical development, empirical investigation, creative practice or novel applications. We particularly encourage interdisciplinary research that brings together technological, artistic, humanistic and social perspectives."
+    ]
+  },
+  "topicGroups": [
+    {
+      "title": "1. Entertainment Design and Analysis",
+      "topics": [
+        "Game design, development and evaluation",
+        "Interactive narratives and digital storytelling",
+        "Entertainment robotics, interactive toys and playful devices",
+        "Social computing and social entertainment",
+        "Emerging genres of interactive and digital entertainment",
+        "Player experience and playtesting",
+        "Design methodologies and research through design"
+      ]
+    },
+    {
+      "title": "2. Digital Arts, Music and Interactive Installations",
+      "topics": [
+        "Digital and interactive art",
+        "Novel interfaces for musical expression",
+        "Interactive and collaborative music systems",
+        "Computational creativity",
+        "Interactive performance and live entertainment",
+        "Public art and interactive installations",
+        "Multisensory and crossmodal experiences",
+        "Creative applications of emerging technologies"
+      ]
+    },
+    {
+      "title": "3. Immersive and Extended Reality Entertainment",
+      "topics": [
+        "Virtual, augmented and mixed reality",
+        "Immersive games and interactive experiences",
+        "Ubiquitous, pervasive and location-based entertainment",
+        "Transmedia storytelling",
+        "Virtual worlds, metaverse entertainment and social XR",
+        "Spatial computing and embodied interaction",
+        "Immersive cultural heritage experiences"
+      ]
+    },
+    {
+      "title": "4. Serious Games and Entertainment with Purpose",
+      "topics": [
+        "Games for education and learning",
+        "Games for health and well-being",
+        "Games for cultural heritage",
+        "Games for social change and societal impact",
+        "Gamification and playful interaction",
+        "Exergaming and physical activity",
+        "Simulation and game-based training",
+        "Advergames and interactive marketing",
+        "Generative AI in serious game design"
+      ]
+    },
+    {
+      "title": "5. Accessibility, Inclusion and Ethics",
+      "topics": [
+        "Accessible games and entertainment technologies",
+        "Assistive technologies and adaptive interfaces",
+        "Inclusive and universal design",
+        "Entertainment for diverse audiences and abilities",
+        "Diversity and representation in digital entertainment",
+        "Ethical and responsible entertainment computing",
+        "Sustainability and environmental considerations",
+        "Digital well-being and responsible engagement"
+      ]
+    },
+    {
+      "title": "6. Human Experience and Entertainment",
+      "topics": [
+        "Psychological and theoretical foundations of entertainment",
+        "Emotion and affective interaction",
+        "Enjoyment, engagement, immersion and presence",
+        "Aesthetic and multisensory experiences",
+        "Social and cultural dimensions of digital entertainment",
+        "Entertainment, identity and community",
+        "Persuasive and transformative experiences",
+        "Evaluation methodologies for entertainment experiences"
+      ]
+    },
+    {
+      "title": "7. Computational Methods and Technologies for Entertainment",
+      "topics": [
+        "Artificial intelligence and machine learning",
+        "Generative AI and human–AI co-creativity",
+        "Procedural content and narrative generation",
+        "Intelligent characters and autonomous agents",
+        "Computer graphics, animation and visual effects",
+        "Big data, data analytics and player modelling",
+        "Adaptive and personalised entertainment systems",
+        "Security, privacy and trust in digital entertainment",
+        "Algorithmic and computational approaches to board and card games",
+        "Novel hardware and human interaction technologies",
+        "Emerging computational paradigms for entertainment"
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "journal-track",
+      "name": "Journal Track",
+      "venueBadge": "Elsevier Entertainment Computing (ENTCOM) Special Issue",
+      "reviewBadge": "Double-Blind Peer Review",
+      "summary": "The IFIP-ICEC 2027 Journal Track offers authors the opportunity to publish high-impact, mature research with original results in a special issue of Elsevier's international scientific journal Entertainment Computing (ENTCOM), in addition to the regular Conference Track.",
+      "details": [
+        "Journal submissions undergo a double-blind peer-review process. Accepted papers follow Elsevier's editorial and publication process, and authors will be required to present their work at ICEC 2027.",
+        "Papers not accepted at the first review stage may be revised and resubmitted to the regular IFIP-ICEC 2027 Conference Track, provided they are no longer under consideration by the journal. The submission schedule is designed to facilitate this process.",
+        "When uploading manuscripts via ENTCOM Editorial Manager, authors should select VSI: ENTCOM_ICEC 2027 as the special issue."
+      ],
+      "guestEditors": [
+        "Barbara Göbl, University of Vienna, Austria",
+        "Kazutaka Kurihara, Tsuda University, Japan",
+        "Gareth W. Young, Trinity College Dublin, Ireland"
+      ],
+      "externalLinks": [
+        {
+          "label": "Special Issue Call for Papers (ScienceDirect)",
+          "url": "https://www.sciencedirect.com/special-issue/339910/the-26th-ifip-international-conference-on-entertainment-computing"
+        }
+      ]
+    },
+    {
+      "id": "conference-track",
+      "name": "Conference Track",
+      "venueBadge": "Springer LNCS Proceedings",
+      "reviewBadge": "Double-Blind Peer Review",
+      "summary": "The Conference Track welcomes substantial contributions reporting original research in entertainment computing, including technological innovations, theoretical advances, empirical studies, design research or other significant contributions to the field.",
+      "details": [
+        "Conference Papers should not exceed 12 pages, excluding references, and must be prepared using the Springer Lecture Notes in Computer Science (LNCS) format. The length of a submission should be appropriate to the nature and significance of its contribution.",
+        "Submissions undergo double-blind peer review. Where appropriate, reviewers may recommend that a submission be considered for the Works-in-Progress Track.",
+        "Accepted papers will be presented at the conference and are intended for publication in the conference proceedings in Springer's Lecture Notes in Computer Science series, subject to at least one author registering and presenting the work."
+      ]
+    },
+    {
+      "id": "work-in-progress",
+      "name": "Works-in-Progress",
+      "venueBadge": "Springer LNCS Proceedings",
+      "reviewBadge": "Double-Blind Peer Review",
+      "summary": "The Works-in-Progress (WiP) Track provides a forum for emerging research, exploratory investigations, innovative concepts, preliminary findings and projects that are still under development.",
+      "details": [
+        "Particularly suitable for researchers seeking constructive feedback from the entertainment computing community before completing a larger body of work.",
+        "Submissions should clearly identify the research problem, the approach being investigated, the progress achieved to date and the potential contribution to the field.",
+        "Works-in-Progress submissions should not exceed 8 pages, excluding references, using the Springer LNCS format, and undergo double-blind peer review. Accepted contributions will be presented at the conference and are intended for inclusion in the conference proceedings."
+      ]
+    },
+    {
+      "id": "workshops",
+      "name": "Workshops",
+      "venueBadge": "Half-Day (4h) or Full-Day (8h) Sessions",
+      "reviewBadge": "Committee Review",
+      "summary": "ICEC 2027 invites proposals for workshops addressing established or emerging areas of entertainment computing, providing an opportunity for focused discussion, collaborative exploration and community building. Workshops may be organised as half-day (4-hour) or full-day (8-hour) events. Workshop proposals should include:",
+      "details": [
+        "A title and short abstract of no more than 50 words.",
+        "The motivation, objectives and research context.",
+        "A description of the proposed activities and workshop format.",
+        "The intended audience and anticipated number of participants.",
+        "The proposed approach to participant recruitment and selection.",
+        "Names, affiliations, contact details and brief biographies of the organisers.",
+        "Anticipated outcomes, such as publications, research networks or collaborative projects.",
+        "A proposed schedule and any technical or logistical requirements."
+      ],
+      "closingNote": "Workshop organisers wishing to have their contribution considered for inclusion in the conference proceedings may additionally submit a paper of up to 6 pages, excluding references, in Springer LNCS format by the Conference Paper submission deadline (22 April 2027). Regular workshop proposals will not be included in the proceedings."
+    },
+    {
+      "id": "tutorials",
+      "name": "Tutorials",
+      "venueBadge": "3-Hour or 6-Hour Sessions",
+      "reviewBadge": "Committee Review",
+      "summary": "Tutorials provide opportunities for conference participants to acquire new knowledge, develop practical skills and become familiar with emerging methods, tools and technologies relevant to entertainment computing. Tutorial proposals should be approximately two pages in length and include:",
+      "details": [
+        "The tutorial title and objectives.",
+        "The background and relevance of the topic.",
+        "A summary of the planned content and activities.",
+        "The intended audience and any prerequisite knowledge.",
+        "The proposed duration (3 or 6 hours).",
+        "Any equipment or software requirements.",
+        "Contact details and relevant biographical information for the organisers."
+      ],
+      "closingNote": "Tutorial organisers may additionally submit a paper of up to 6 pages in Springer LNCS format by the Conference Paper submission deadline (22 April 2027) for consideration for inclusion in the proceedings. Regular tutorial proposals will not be included in the proceedings."
+    },
+    {
+      "id": "interactive-showcase",
+      "name": "Interactive Entertainment Showcase",
+      "venueBadge": "Live Exhibition · Regular (LNCS) & Late Rounds",
+      "reviewBadge": "Peer-Reviewed",
+      "summary": "The Interactive Entertainment Showcase celebrates innovative systems, creative artefacts and experiences that demonstrate new possibilities for entertainment computing.",
+      "details": [
+        "We welcome interactive demonstrations, games, immersive experiences, digital artworks, installations, novel interfaces and experimental entertainment systems from researchers, artists, designers and industry professionals.",
+        "We particularly encourage submissions that enable conference participants to interact with, play or otherwise directly experience the work.",
+        "Submissions comprise a 4–5-page document in Springer LNCS format: an extended abstract of up to four pages explaining the concept, context, implementation and contribution, plus a supplementary page with a demonstration video link and technical, electrical, connectivity and physical space requirements.",
+        "Two submission deadlines are available: contributions accepted through the initial submission round (22 April 2027) are intended for inclusion in the conference proceedings; late submissions (12 July 2027) are eligible for presentation at the conference but will not be included in the proceedings."
+      ]
+    },
+    {
+      "id": "student-competition",
+      "name": "Student Game and Interactive Entertainment Competition",
+      "venueBadge": "Live Showcase, Awards · Regular (LNCS) & Late Rounds",
+      "reviewBadge": "Juried Panel Review",
+      "summary": "The Student Competition provides an opportunity for undergraduate, master's and doctoral students (individually or in teams) to showcase their creativity, technical skills and research contributions through playable games, interactive installations or demonstrable entertainment experiences.",
+      "details": [
+        "Entries should make a meaningful contribution to research, design or creative practice. For team entries, total development effort should not exceed 48 person-months.",
+        "Submissions include a 4–6-page extended abstract in Springer LNCS format, visual material illustrating the experience, a video of at least 90 seconds demonstrating the work, and (where applicable) a link to an executable version.",
+        "At least one student author must register for the conference and demonstrate the work in person. Entries are evaluated by an expert jury, and the winner will be announced during the conference.",
+        "Two submission deadlines are available: contributions accepted through the initial submission round (22 April 2027) may be included in the conference proceedings; late submissions (12 July 2027) are eligible for participation in the competition but will not be included in the proceedings."
+      ]
+    },
+    {
+      "id": "doctoral-consortium",
+      "name": "Doctoral Consortium",
+      "venueBadge": "Interdisciplinary Mentoring Forum (Not in Proceedings)",
+      "reviewBadge": "Mentor Panel Review",
+      "summary": "The Doctoral Consortium offers doctoral researchers in entertainment computing an opportunity to discuss their research with experienced academics and fellow doctoral students in a supportive and interdisciplinary environment.",
+      "details": [
+        "Intended to help participants refine their research questions, strengthen methodological approaches, explore new research directions and build connections across the research community.",
+        "We particularly welcome applications from doctoral students who have established a research direction and made some progress, while still at a stage where constructive feedback can meaningfully influence their work.",
+        "Applicants submit a 4-page extended abstract in Springer LNCS format along with a brief biographical note, supervisor details and a statement of expected gains and contributions.",
+        "Doctoral Consortium submissions will not be included in the conference proceedings."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "_documentation": {
+    "description": "Global configuration for IFIP ICEC 2027. Edit navigation status ('active', 'coming-soon', 'hidden') or toggle 'showNewsSection' (true/false) without touching HTML."
+  },
+  "conference": {
+    "shortTitle": "IFIP ICEC 2027",
+    "fullTitle": "26th IFIP International Conference on Entertainment Computing",
+    "tagline": "Exploring the Future of Interactive Entertainment",
+    "websiteUrl": "https://icec2027.scss.tcd.ie",
+    "datesSummary": "26–29 October 2027",
+    "venueShort": "Trinity College Dublin, Dublin, Ireland",
+    "venueDepartment": "School of Computer Science and Statistics (SCSS)",
+    "contactEmail": "icec2027-info@scss.tcd.ie",
+    "submissionSystemName": "Electronic Submission System (URL to be added)",
+    "submissionUrl": "#track-guidelines"
+  },
+  "features": {
+    "showNewsSection": false
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "index.html",
+      "status": "active"
+    },
+    {
+      "id": "cfp",
+      "label": "Call for Papers",
+      "href": "cfp.html",
+      "status": "active"
+    },
+    {
+      "id": "submission",
+      "label": "Submission",
+      "href": "submission.html",
+      "status": "active"
+    },
+    {
+      "id": "committees",
+      "label": "Organisation",
+      "href": "committees.html",
+      "status": "active"
+    },
+    {
+      "id": "venue",
+      "label": "Venue",
+      "href": "venue.html",
+      "status": "active"
+    },
+    {
+      "id": "keynotes",
+      "label": "Keynotes",
+      "href": "keynotes.html",
+      "status": "coming-soon"
+    },
+    {
+      "id": "program",
+      "label": "Programme",
+      "href": "program.html",
+      "status": "coming-soon"
+    },
+    {
+      "id": "registration",
+      "label": "Registration",
+      "href": "registration.html",
+      "status": "coming-soon"
+    }
+  ],
+  "footer": {
+    "aboutText": "26th IFIP International Conference on Entertainment Computing, organised with IFIP TC14 and hosted by the School of Computer Science and Statistics at Trinity College Dublin.",
+    "copyright": "© 2027 IFIP ICEC 2027 · Trinity College Dublin."
+  }
+}

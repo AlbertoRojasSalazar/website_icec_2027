@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call for Papers — IFIP ICEC 2027</title>
+  <meta name="description" content="Call for Papers, Topics of Interest, and Contribution Tracks for IFIP ICEC 2027 at Trinity College Dublin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="module" src="js/components.js"></script>
+  <script type="module" src="js/render-data.js"></script>
+</head>
+
+<body>
+  <site-header></site-header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-label">Authors &amp; Contributors</span>
+        <h1 class="page-header__title">Call for Papers</h1>
+        <p class="page-header__desc">
+          Topics of interest, contribution tracks, and tentative deadlines for the 26th IFIP International Conference on
+          Entertainment Computing at Trinity College Dublin.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container doc-layout">
+        <!-- Sticky Sidebar / Mobile Quick-Jump Navigation -->
+        <aside class="doc-toc" aria-label="Call for Papers navigation">
+          <nav id="cfp-toc">
+            <div class="doc-toc__heading">On this page</div>
+            <ul class="doc-toc__list">
+              <li><a href="#introduction" class="doc-toc__link">Aims and Scope</a></li>
+              <li><a href="#topics" class="doc-toc__link">Topics of Interest</a></li>
+              <li><a href="#tracks" class="doc-toc__link">Contribution Tracks</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <!-- Main CFP Content -->
+        <div class="doc-content">
+          <section id="introduction" class="doc-section" aria-labelledby="intro-heading">
+            <span class="section-label">Overview</span>
+            <h2 id="intro-heading">Aims and Scope</h2>
+            <div id="cfp-intro-container" aria-live="polite">
+              <div class="data-loading">Loading introduction...</div>
+            </div>
+          </section>
+
+          <section id="topics" class="doc-section" aria-labelledby="topics-heading">
+            <span class="section-label">Research &amp; Creative Themes</span>
+            <h2 id="topics-heading">Topics of Interest</h2>
+            <p class="text-muted mb-2">
+              Topics of interest span, but are not limited to, the following categories across all conference tracks:
+            </p>
+            <div id="cfp-topics-container" aria-live="polite">
+              <div class="data-loading">Loading topics of interest...</div>
+            </div>
+          </section>
+
+          <section id="tracks" class="doc-section" aria-labelledby="tracks-heading">
+            <span class="section-label">Participation Pathways</span>
+            <h2 id="tracks-heading">Contribution Tracks</h2>
+            <p class="text-muted mb-2">
+              Contributions are invited in a range of formats accommodating mature research, exploratory work, practical demonstrations, creative artefacts and community-building activities. Select a track below to inspect its scope, key dates, and direct submission guidelines.
+            </p>
+            <div id="cfp-tracks-container" aria-live="polite">
+              <div class="data-loading">Loading contribution tracks...</div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+
+</html>

@@ -1,0 +1,226 @@
+{
+  "_documentation": {
+    "description": "Official submission guidelines for submission.html aligned with the IFIP-ICEC 2027 Steering Committee CFP. Track IDs match data/dates.json and data/cfp.json."
+  },
+  "generalPolicies": {
+    "portals": [
+      {
+        "id": "journal-portal",
+        "name": "Journal Track Portal (Elsevier Editorial Manager)",
+        "url": "https://www.editorialmanager.com/entcom/",
+        "buttonLabel": "Submit to Journal Track (Editorial Manager)",
+        "status": "Open",
+        "note": "Select \"VSI: ENTCOM_ICEC 2027\" as the special issue when uploading your manuscript to Entertainment Computing (ENTCOM)."
+      },
+      {
+        "id": "conference-portal",
+        "name": "Conference & Other Tracks Submission System",
+        "url": null,
+        "buttonLabel": "Submit to Conference Portal",
+        "status": "URL to be added",
+        "note": "Used for Conference Track, Works-in-Progress, Workshops, Tutorials, Interactive Entertainment Showcase, Student Competition, and Doctoral Consortium."
+      }
+    ],
+    "ethicsAndAI": [
+      {
+        "title": "Publication Venues",
+        "text": "The conference proceedings are planned for publication in Springer's Lecture Notes in Computer Science (LNCS) series. Accepted contributions to the Journal Track follow a separate editorial and publication process for a special issue of Elsevier's Entertainment Computing (ENTCOM) journal."
+      },
+      {
+        "title": "Language & Originality",
+        "text": "All submissions must be written in English. Authors must ensure their contributions are original and that submissions intended for publication are not simultaneously under consideration elsewhere."
+      },
+      {
+        "title": "Anonymisation",
+        "text": "Submissions to tracks employing double-blind peer review must be appropriately anonymised, including any supplementary materials and file metadata."
+      },
+      {
+        "title": "Ethics & Generative AI Disclosure [PROVISIONAL]",
+        "text": "Studies involving human participants must comply with institutional ethics approval. Generative AI tools cannot be listed as authors; any substantive use in writing, coding, or asset creation must be transparently disclosed."
+      },
+      {
+        "title": "Registration & Presentation",
+        "text": "At least one author of each accepted contribution must register for IFIP-ICEC 2027 and present the work in person at Trinity College Dublin."
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "journal-track",
+      "name": "Journal Track",
+      "overview": "IFIP-ICEC 2027 offers a Journal Track in addition to the standard Conference Track for high-impact, mature, and unpublished full papers addressing one or more conference topics. Accepted manuscripts are published in a Virtual Special Issue (VSI) of Elsevier's Entertainment Computing (ENTCOM) journal following Elsevier's editorial process, and authors will be required to present their work at ICEC 2027.",
+      "format": "Follow the formatting and preparation rules in the Entertainment Computing Guide for Authors (Elsevier LaTeX / Word).",
+      "templateLabel": "ENTCOM Guide for Authors",
+      "templateUrl": "https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors",
+      "portalLabel": "editorialmanager.com/entcom/",
+      "portalUrl": "https://www.editorialmanager.com/entcom/",
+      "specialIssue": "Select \"VSI: ENTCOM_ICEC 2027\" when uploading your manuscript.",
+      "extraLinks": [
+        {
+          "label": "Entertainment Computing Journal (ScienceDirect)",
+          "url": "https://www.sciencedirect.com/journal/entertainment-computing"
+        },
+        {
+          "label": "Special Issue Call for Papers (ScienceDirect)",
+          "url": "https://www.sciencedirect.com/special-issue/339910/the-26th-ifip-international-conference-on-entertainment-computing"
+        }
+      ],
+      "pageLimit": "Full mature journal manuscript following ENTCOM guidelines (no strict hard cap)",
+      "fileTypes": "Manuscript plus Elsevier required supplementary files, including a Declaration of Interest Statement and Conflict of Interest form (templates available on Editorial Manager; ENTCOM Submission Steps URL to be added).",
+      "anonymization": "Double-Blind Peer Review — appropriately anonymise the manuscript, supplementary materials, and PDF metadata.",
+      "reviewOutcomesIntro": "Before the rebuttal phase, each paper receives one of four outcomes:",
+      "reviewOutcomes": [
+        {
+          "label": "Accept",
+          "text": "Eligible for publication in the Entertainment Computing special issue."
+        },
+        {
+          "label": "Accept with minor revisions",
+          "text": "Eligible for publication in the Entertainment Computing special issue once requested revisions are completed on time."
+        },
+        {
+          "label": "Preliminary accept with major revisions",
+          "text": "Not eligible for the special issue; may be revised and resubmitted to the Conference Track once no longer under journal consideration."
+        },
+        {
+          "label": "Reject",
+          "text": "Not accepted for the special issue or the conference."
+        }
+      ],
+      "reviewOutcomesNote": "Only papers in categories 1 and 2 can be accepted for publication in the Entertainment Computing special issue, provided the requested changes are completed on time. Papers not accepted at the first review stage (category 3) may be revised and resubmitted to the regular IFIP-ICEC 2027 Conference Track, provided they are no longer under consideration by the journal; the Conference Track deadline (22 April 2027) follows the first journal notification (16 April 2027) to facilitate this process. We strongly recommend submitting only mature results to the Journal Track.",
+      "guestEditors": [
+        "Barbara Göbl, University of Vienna, Austria",
+        "Kazutaka Kurihara, Tsuda University, Japan",
+        "Gareth W. Young, Trinity College Dublin, Ireland"
+      ],
+      "submissionNote": null
+    },
+    {
+      "id": "conference-track",
+      "name": "Conference Track",
+      "format": "Springer Lecture Notes in Computer Science (LNCS) (LaTeX2e / Word)",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "Up to 12 pages, excluding references (length should be appropriate to the nature and significance of the contribution)",
+      "fileTypes": "PDF for initial review; LaTeX/Word source files and Springer publishing forms for camera-ready",
+      "anonymization": "Double-Blind Peer Review — remove author names, affiliations, self-identifying citations, and identifying metadata from the manuscript and any supplementary materials.",
+      "submissionNote": "Where appropriate, reviewers may recommend that a submission be considered for the Works-in-Progress Track. Publication in Springer LNCS is subject to at least one author registering and presenting the work at ICEC 2027."
+    },
+    {
+      "id": "work-in-progress",
+      "name": "Works-in-Progress",
+      "format": "Springer Lecture Notes in Computer Science (LNCS) (LaTeX2e / Word)",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "Up to 8 pages, excluding references",
+      "fileTypes": "PDF for initial review; LaTeX/Word source files and Springer publishing forms for camera-ready",
+      "anonymization": "Double-Blind Peer Review — appropriately anonymise the manuscript, supplementary files, and PDF metadata.",
+      "submissionNote": "Submissions should clearly identify the research problem, the approach being investigated, the progress achieved to date, and the potential contribution to the field. Accepted contributions are intended for inclusion in the Springer LNCS proceedings."
+    },
+    {
+      "id": "workshops",
+      "name": "Workshops",
+      "overview": "Workshops may be organised as half-day (4-hour) or full-day (8-hour) events. Regular workshop proposals are not included in the conference proceedings; organisers wishing to be considered for LNCS proceedings inclusion may additionally submit a 6-page paper (excluding references) by the Conference Paper submission deadline (22 April 2027).",
+      "proposalChecklistTitle": "Required Information for Workshop Proposals",
+      "proposalChecklist": [
+        "A title and short abstract of no more than 50 words.",
+        "The motivation, objectives and research context.",
+        "A description of the proposed activities and workshop format.",
+        "The intended audience and anticipated number of participants.",
+        "The proposed approach to participant recruitment and selection.",
+        "Names, affiliations, contact details and brief biographies of the organisers.",
+        "Anticipated outcomes, such as publications, research networks or collaborative projects.",
+        "A proposed schedule and any technical or logistical requirements."
+      ],
+      "format": "Structured Workshop Proposal PDF; or Springer LNCS format (LaTeX2e / Word) for the optional proceedings paper",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates (for optional proceedings paper)",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "Concise proposal PDF; optional LNCS proceedings paper up to 6 pages, excluding references",
+      "fileTypes": "Single PDF proposal (plus optional 6-page Springer LNCS paper by 22 April 2027 if applying for proceedings inclusion)",
+      "anonymization": "Single-Blind / Committee Review; organiser names, affiliations, contact details, and brief biographies must be included.",
+      "submissionNote": "Regular workshop proposals will not be included in the proceedings."
+    },
+    {
+      "id": "tutorials",
+      "name": "Tutorials",
+      "overview": "Tutorials run for 3 or 6 hours and help conference participants acquire practical skills and familiarity with emerging methods, tools, and technologies. Regular tutorial proposals are not included in the proceedings; organisers may additionally submit a paper of up to 6 pages in Springer LNCS format by the Conference Paper submission deadline (22 April 2027) for proceedings consideration.",
+      "proposalChecklistTitle": "Required Information for Tutorial Proposals (~2 Pages)",
+      "proposalChecklist": [
+        "The tutorial title and objectives.",
+        "The background and relevance of the topic.",
+        "A summary of the planned content and activities.",
+        "The intended audience and any prerequisite knowledge.",
+        "The proposed duration (3 or 6 hours).",
+        "Any equipment or software requirements.",
+        "Contact details and relevant biographical information for the organisers."
+      ],
+      "format": "Structured Tutorial Proposal PDF (~2 pages); or Springer LNCS format (LaTeX2e / Word) for the optional proceedings paper",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates (for optional proceedings paper)",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "Approximately 2 pages for tutorial proposals; optional LNCS proceedings paper up to 6 pages",
+      "fileTypes": "Single PDF proposal (plus optional 6-page Springer LNCS paper by 22 April 2027 if applying for proceedings inclusion)",
+      "anonymization": "Single-Blind / Committee Review; presenter contact details and relevant biographies must be included.",
+      "submissionNote": "Regular tutorial proposals will not be included in the proceedings."
+    },
+    {
+      "id": "interactive-showcase",
+      "name": "Interactive Entertainment Showcase",
+      "overview": "Submissions celebrate innovative systems, games, immersive experiences, digital artworks, installations, and novel interfaces that participants can directly interact with or play. Two submission rounds are available: the initial round (22 April 2027) is intended for Springer LNCS proceedings inclusion, while late submissions (12 July 2027) are eligible for conference presentation only (not included in the proceedings).",
+      "proposalChecklistTitle": "Document Structure (4–5 Pages, Springer LNCS)",
+      "proposalChecklist": [
+        "Extended abstract (up to 4 pages): explains the concept, its context, implementation, and contribution (clear images depicting physical use and experience are encouraged).",
+        "Supplementary page (1 page): link to a demonstration video plus technical, electrical, connectivity, and physical space requirements (display and footprint needs).",
+        "Conference Logistics: Standard demos have access to a table, chairs, and internet connection; for larger installations, specify a minimal set-up. The organisation cannot arrange equipment shipping or rental."
+      ],
+      "format": "Springer Lecture Notes in Computer Science (LNCS) (LaTeX2e / Word)",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "4–5 pages (up to 4 pages extended abstract + 1 supplementary page with video link and technical/space requirements)",
+      "fileTypes": "PDF document containing the extended abstract, online demonstration video link, and technical/space requirements supplement",
+      "anonymization": "Double-Blind Peer Review — appropriately anonymise the manuscript and supplementary materials for review.",
+      "submissionNote": "Initial round submissions (22 April 2027) are intended for LNCS proceedings; late submissions (12 July 2027) are eligible for live showcase presentation only."
+    },
+    {
+      "id": "student-competition",
+      "name": "Student Game and Interactive Entertainment Competition",
+      "overview": "Open to undergraduate, master's, and doctoral students submitting individually or in teams (maximum total development effort of 48 person-months). Two submission rounds are available: initial round submissions (22 April 2027) may be included in the proceedings, while late submissions (12 July 2027) are eligible for competition participation only (not included in the proceedings).",
+      "proposalChecklistTitle": "Student Competition Submission Requirements",
+      "proposalChecklist": [
+        "A 4–6-page extended abstract in Springer LNCS format describing the motivation, research objectives, design, and contribution of the work.",
+        "Visual material illustrating the experience.",
+        "A video of at least 90 seconds demonstrating the work.",
+        "Where applicable, a link to an executable version of the game or experience.",
+        "Team development effort must not exceed 48 person-months, and at least one student author must register and demonstrate the work in person to compete for expert jury awards."
+      ],
+      "format": "Springer LNCS Extended Abstract + Visual Material, Video (≥ 90s) & Executable Link (where applicable)",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "4–6 pages extended abstract in Springer LNCS format",
+      "fileTypes": "PDF extended abstract (with visual material) + video link (≥ 90 seconds) + executable download link where applicable",
+      "anonymization": "Single-Blind Juried Review — student names, university affiliation, and academic level should be included.",
+      "submissionNote": "Initial round deadline (22 April 2027) qualifies for proceedings consideration; late deadline (12 July 2027) qualifies for competition participation at ICEC 2027 without proceedings publication."
+    },
+    {
+      "id": "doctoral-consortium",
+      "name": "Doctoral Consortium",
+      "overview": "Open to doctoral students in entertainment computing who have established a research direction and made some progress while still at a stage where constructive feedback can meaningfully influence their work. Doctoral Consortium submissions will not be included in the conference proceedings.",
+      "proposalChecklistTitle": "Required Contents of the 4-Page Extended Abstract (Springer LNCS)",
+      "proposalChecklist": [
+        "The research problem and its motivation.",
+        "The relevant research context and state of the art.",
+        "The proposed research questions and methodology.",
+        "Progress and findings to date, where applicable.",
+        "The anticipated contribution to entertainment computing.",
+        "The questions or challenges on which the applicant would particularly welcome feedback.",
+        "Accompanying materials: a brief biographical note, details of the doctoral supervisor, and a statement explaining what the applicant hopes to gain from, and contribute to, the consortium."
+      ],
+      "format": "Springer Lecture Notes in Computer Science (LNCS) (LaTeX2e / Word)",
+      "templateLabel": "Springer LNCS Author Guidelines & Templates",
+      "templateUrl": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+      "pageLimit": "4-page extended abstract in Springer LNCS format, plus brief biographical note, supervisor details, and gain/contribute statement",
+      "fileTypes": "Single combined PDF file containing the 4-page extended abstract and accompanying statements",
+      "anonymization": "Single-Blind Mentor Panel Review — applicant name, biographical note, institution, and doctoral supervisor details must be included.",
+      "submissionNote": "Doctoral Consortium submissions are due on 12 July 2027 and will not be included in the conference proceedings."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IFIP ICEC 2027 — Trinity College Dublin</title>
+  <meta name="description"
+    content="26th IFIP International Conference on Entertainment Computing, hosted at Trinity College Dublin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="module" src="js/components.js"></script>
+  <script type="module" src="js/render-data.js"></script>
+</head>
+
+<body>
+  <site-header></site-header>
+
+  <main id="main-content">
+    <!-- Full-Bleed Hero Section with Provisional Background Image -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__content">
+        <div class="hero__meta">
+          <span>26th Annual Conference · IFIP TC14</span>
+        </div>
+
+        <h1 id="hero-title" class="hero__title">IFIP ICEC 2027</h1>
+        <p class="hero__subtitle">
+          The 26th IFIP International Conference on Entertainment Computing
+        </p>
+        <p class="hero__tagline">
+          Exploring the Future of Interactive Entertainment
+        </p>
+
+        <div class="hero__details">
+          <span><strong>Venue:</strong> Trinity College Dublin, Dublin, Ireland</span>
+          <span><strong>Dates:</strong> <span data-site-field="datesSummary">26–29 October 2027</span></span>
+        </div>
+      </div>
+      <span class="hero__credit">Trinity College Dublin</span>
+    </section>
+
+    <!-- Official Conference & Host Logos Strip -->
+    <section class="brand-strip" aria-label="Conference and Host Institution Logos">
+      <div class="container brand-strip__inner">
+        <img src="assets/logos/ifip_icec_logo_light.png"
+          alt="IFIP ICEC — International Conference on Entertainment Computing" class="brand-strip__logo--icec" />
+        <img src="assets/logos/tcd_logo_color.jpg" alt="Trinity College Dublin — The University of Dublin"
+          class="brand-strip__logo--tcd" />
+      </div>
+    </section>
+
+    <!-- Concise Overview -->
+    <section class="section" aria-labelledby="about-heading">
+      <div class="container prose">
+        <span class="section-label">About</span>
+        <h2 id="about-heading">IFIP ICEC 2027 at Trinity College Dublin</h2>
+        <p class="lead">
+          The 26th IFIP International Conference on Entertainment Computing (IFIP-ICEC 2027) will take place at Trinity
+          College Dublin, Ireland, from 26–29 October 2027. The conference is organised by the International Federation
+          for Information Processing (IFIP) Technical Committee 14 on Entertainment Computing and hosted by the School
+          of Computer Science and Statistics at Trinity College Dublin.
+        </p>
+        <p>
+          Established in 2002, ICEC is one of the longest-running international scientific conferences dedicated to
+          entertainment computing. It brings together researchers, practitioners, artists, designers and industry
+          professionals from around the world to explore the technologies, theories, practices and experiences that
+          shape interactive digital entertainment — spanning computer science, human-computer interaction, game design,
+          interactive storytelling, digital arts, immersive technologies and the social and cultural dimensions of
+          entertainment.
+        </p>
+        <p class="mb-0">
+          We invite you to join us in Dublin, a city with a rich literary, artistic and cultural heritage and a vibrant
+          technology and creative industries sector, for four days of research presentations, demonstrations, workshops,
+          discussions and networking.
+        </p>
+      </div>
+    </section>
+
+    <!-- Important News (Hidden by default; activate via data/site-config.json -> features.showNewsSection: true) -->
+    <section id="news-section" class="section section--divider" aria-labelledby="news-heading" hidden>
+      <div class="container">
+        <span class="section-label">Updates</span>
+        <h2 id="news-heading">Important News</h2>
+        <div id="news-container" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Important Dates (data/dates.json) -->
+    <section class="section section--tint" aria-labelledby="dates-heading">
+      <div class="container">
+        <span class="section-label">Timeline</span>
+        <h2 id="dates-heading">Important Dates</h2>
+
+        <div id="dates-container" aria-live="polite">
+          <div class="data-loading">Loading important dates...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="section" aria-labelledby="links-heading">
+      <div class="container">
+        <h2 id="links-heading" class="mb-2">Explore ICEC 2027</h2>
+        <div class="grid-3">
+          <div>
+            <h3>Call for Papers</h3>
+            <p class="text-muted">Journal and Conference tracks, work-in-progress, demos, workshops, and topics of
+              interest.</p>
+            <a href="cfp.html">View Call for Papers &rarr;</a>
+          </div>
+          <div>
+            <h3>Venue &amp; Travel</h3>
+            <p class="text-muted">Campus overview at Trinity College Dublin, transit from Dublin Airport, and local map.
+            </p>
+            <a href="venue.html">Plan your visit &rarr;</a>
+          </div>
+          <div>
+            <h3>Organisation &amp; Programme</h3>
+            <p class="text-muted">Conference chairs, scientific committee chairs, and a preview of the conference schedule.
+            </p>
+            <a href="committees.html">View Organisation &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors Section (data/sponsors.json) -->
+    <section class="section section--divider" aria-labelledby="sponsors-heading">
+      <div class="container">
+        <span class="section-label">Supporters</span>
+        <h2 id="sponsors-heading">Sponsors</h2>
+        <div id="sponsors-container" aria-live="polite">
+          <div class="data-loading">Loading sponsors...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+
+</html>

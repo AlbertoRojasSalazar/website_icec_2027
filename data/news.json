@@ -1,0 +1,14 @@
+{
+  "_documentation": {
+    "description": "Important conference news and announcements for index.html. Currently hidden by 'features.showNewsSection: false' in data/site-config.json. Set that flag to true when ready to publish announcements."
+  },
+  "items": [
+    {
+      "date": "December 2026",
+      "title": "[Sample Announcement] IFIP ICEC 2027 Call for Papers Now Open",
+      "summary": "We welcome submissions across the Journal Track (Entertainment Computing, Elsevier) and Conference Tracks.",
+      "link": "cfp.html",
+      "linkLabel": "Read Call for Papers"
+    }
+  ]
+}
